@@ -1,0 +1,1 @@
+Vamos abordar aqui como fazer as operações de persistência
